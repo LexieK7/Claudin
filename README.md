@@ -1,5 +1,12 @@
 # Claudin
 
+Official code repository for **“Automated Standardization of Companion Diagnostics Using Deep Learning: Claudin18.2 as a Paradigm in Gastric Cancer”**, accepted for publication in *MedComm*.
+
+## Overview
+
+Standardized assessment of Claudin18.2 (CLDN18.2) immunohistochemical staining is important for companion diagnostics in gastric cancer. This study investigates a deep learning-based approach to support objective and consistent assessment of pathological images.
+
+
 # TCRM and SIDM
 
 This repository provides two pathology image classification modules based on the UNI pathology foundation model:
@@ -201,10 +208,10 @@ If you use this code in your research, please cite our work:
 
 ```bibtex
 @article{,
-  title   = {},
-  author  = {},
-  journal = {},
-  year    = {}
+  title   = {Automated Standardization of Companion Diagnostics Using Deep Learning: Claudin18.2 as a Paradigm in Gastric Cancer},
+  author  = {Zhang X, Zheng K, Chen J, Zheng X, Zhao Z, Hu W, Liu L, Lu S, Zhou J, Kong L, Wen X, Luo R, Zhang Y, Nie R, Yun J, Wang R, Xie D, Guo R, Cai MY},
+  journal = {MedComm },
+  year    = {2026}
 }
 ```
 
